@@ -7,6 +7,9 @@ jquery.rateit.min.js, rateit.css, delete.gif, star.gif (included in download)
 Place a reference to the rateit.css stylesheet into the page head.
 Place a script reference to jquery.rateit.min.js before your `</body>` tag.
 
+## Examples
+See [http://gjunge.github.io/rateit.js/examples/](http://gjunge.github.io/rateit.js/examples/)
+
 ## Options
 
 The following options can be set. See the online examples (or the one included in the download) in order to see different configuration utilizing these options.
@@ -22,6 +25,9 @@ When this value is true, the value looks visually different than a normal value 
 HTML: `data-rateit-resetable`, JS: `resetable` =  when not readonly, whether to show the reset button (default: true)  
 HTML: `data-rateit-starwidth`, JS:  `starwidth` = width of the star picture  
 HTML: `data-rateit-starheight`, JS: `starheight` = height of the star picture  
+**NEW:**  
+HTML: `data-rateit-mode`, JS: `mode` =  display mode , either `bg` for traditional background image or `font` for using icon fonts (default: bg).  
+HTML: `data-rateit-icon`, JS: `icon` = the icon from the icon font to be used  (default ★)
 
 You can set RateIt options in many different ways:
 
