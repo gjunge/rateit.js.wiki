@@ -23,6 +23,12 @@ HTML: `data-rateit-resetable`, JS: `resetable` =  when not readonly, whether to 
 HTML: `data-rateit-starwidth`, JS:  `starwidth` = width of the star picture  
 HTML: `data-rateit-starheight`, JS: `starheight` = height of the star picture  
 
+## Backingfield options
+For now only the SELECT backing field has additional options that have to be set on the backing field.
+HTML: `<select data-rateit-valuesrc="value|index">`: = this defines how RateIt correlates the value of the plugin with the backingfield. Default is `value`, meaning it looks at the numerical value in the `option[value]`. Setting it to `index`, RateIt will look at the selectedIndex.
+
+
+
 You can set RateIt options in many different ways:
 
 HTML: on the rateit div, using the data-* attributes.  
