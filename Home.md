@@ -23,12 +23,6 @@ HTML: `data-rateit-resetable`, JS: `resetable` =  when not readonly, whether to 
 HTML: `data-rateit-starwidth`, JS:  `starwidth` = width of the star picture  
 HTML: `data-rateit-starheight`, JS: `starheight` = height of the star picture  
 
-## Backingfield options
-For now only the SELECT backing field has additional options that have to be set on the backing field.
-HTML: `<select data-rateit-valuesrc="value|index">`: = this defines how RateIt correlates the value of the plugin with the backingfield. Default is `value`, meaning it looks at the numerical value in the `option[value]`. Setting it to `index`, RateIt will look at the selectedIndex.
-
-
-
 You can set RateIt options in many different ways:
 
 HTML: on the rateit div, using the data-* attributes.  
@@ -36,6 +30,14 @@ HTML: RateIt will get the corresponding values from the backingfield (When it is
 JS: When creating a RateIt object you can add these options as an object into the first parameter ie. `$('XX').rateit( { step : 1 , min : 2 } );`.  
 JS: When a RateIt object exists, you can get/set values in the normal jQuery way: `$('XX').rateit('min')`   to get a value,  `$('XX').rateit('min',3);` to set a value.  
 And you can mix and match. The order of importance is from high to low: Backing field, `data-*`, JS options, JS defaults.  
+
+
+## Backingfield options
+For now only the SELECT backing field has additional options that have to be set on the backing field.  
+HTML: `<select data-rateit-valuesrc="value|index">`: = this defines how RateIt correlates the value of the plugin with the backingfield. Default is `value`, meaning it looks at the numerical value in the `option[value]`. Setting it to `index`, RateIt will look at the selectedIndex.
+
+
+
 
 ## Events
 
